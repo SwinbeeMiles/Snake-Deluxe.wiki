@@ -12,5 +12,3 @@ The following are the extensions that will be developed by the team:
   5. Expand the playing field
   6. Unlockable Snake cosmetics that the player can unlock from normal play
   7. Time limit to spice up the gameplay
- 
-  8. 
